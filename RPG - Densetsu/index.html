@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de RPG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Sistema de RPG</h1>
+    <h2>Atributos</h2>
+    <table id='atributos' class="container" align="center">
+        <thead>
+            <tr id="cabeca">
+                <th>Nome</th>
+                <th>Valor</th>
+                <th>Bônus</th>
+                <th>Rolar</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Destreza</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar" class="atr" id="dxt">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Força</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar" class="atr" id="str">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Constituição</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar" class="atr" id="con">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Inteligência</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar" class="atr" id="int">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Carisma</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar" class="atr" id="car">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Poder</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar" class="atr" id="pow">Rolar</button></td>
+            </tr>
+            <!-- Repita para as outras linhas -->
+        </tbody>
+    </table>
+
+    <h2>Perícias</h2>
+    <table id='pericias' class="container" align="center">
+        <thead>
+            <tr id="cabeca">
+                <th>Nome</th>
+                <th>Valor</th>
+                <th>Bônus</th>
+                <th>Rolar</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Atualidades</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Diplo/Enga</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Fortitude</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Furtividade</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Iniciativa</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Intimidação</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Intuição</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Investigação</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Luta</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Percepção</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            
+            <tr>
+                <td>Pontaria</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Prestidigitação</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Reflexos</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Resistir</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Sanidade</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Sobrevivência</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Técnica</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Vontade</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <!-- Repita para as outras linhas -->
+        </tbody>
+    </table>
+
+    <h2>Adeptas</h2>
+    <table id='adeptas' class="container" align="center">
+        <thead>
+            <tr id="cabeca">
+                <th>Nome</th>
+                <th>Valor</th>
+                <th>Bônus</th>
+                <th>Rolar</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Alquimía</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Artes Marciais</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Bioarqueologia</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Conduzir</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Karma</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Manutenção</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Medicina</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Psicologia</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Religião</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Sorte</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <tr>
+                <td>Tecnologia</td>
+                <td contenteditable="true" class="valor">0</td>
+                <td contenteditable="true" class="bonus">0</td>
+                <td><button class="rolar">Rolar</button></td>
+            </tr>
+            <!-- Repita para as outras linhas -->
+        </tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>
